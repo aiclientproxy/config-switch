@@ -1,0 +1,22 @@
+{
+  "name": "config-switch",
+  "version": "0.1.0",
+  "description": "Config Switch - 一键切换 API 配置，支持 Claude Code、Codex、Gemini 等客户端",
+  "author": "ProxyCast Team",
+  "plugin_type": "builtin",
+  "min_proxycast_version": "1.0.0",
+  "ui": {
+    "surfaces": ["tools", "sidebar"],
+    "icon": "FileCode",
+    "title": "配置管理",
+    "description": "一键切换 API 配置，可独立使用。添加 ProxyCast 可将凭证池转为标准 API",
+    "default_width": 1000,
+    "default_height": 700
+  },
+  "permissions": [
+    "fs:read",
+    "fs:write",
+    "system:clipboard"
+  ],
+  "tags": ["config", "switch", "api", "claude", "codex", "gemini"]
+}
