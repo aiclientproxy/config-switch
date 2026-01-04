@@ -1,9 +1,9 @@
 {
   "name": "config-switch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Config Switch - 一键切换 API 配置，支持 Claude Code、Codex、Gemini 等客户端",
   "author": "ProxyCast Team",
-  "plugin_type": "builtin",
+  "plugin_type": "script",
   "min_proxycast_version": "1.0.0",
   "ui": {
     "surfaces": ["tools", "sidebar"],
